@@ -1,0 +1,29 @@
+{
+  "name": "@hermes-app/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "description": "Hermes assistants mobile app (Expo / React Native).",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.26.0",
+    "@hermes-app/core": "workspace:*",
+    "expo": "~52.0.0",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.9"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.12",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=26",
+    "npm": "npm is refused here: run pnpm install --frozen-lockfile at the repository root"
+  }
+}

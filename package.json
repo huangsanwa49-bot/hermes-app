@@ -1,0 +1,15 @@
+{
+  "name": "hermes-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone desktop (Electron) + mobile (React Native) app for Hermes assistants/subagents.",
+  "scripts": {
+    "spike": "node spike/connect.ts",
+    "typecheck": "tsc -b packages/protocol"
+  },
+  "engines": {
+    "node": ">=26",
+    "npm": "npm is refused here: run pnpm install --frozen-lockfile at the repository root"
+  }
+}
